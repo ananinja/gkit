@@ -3,9 +3,9 @@ package transport
 import (
 	"net/http"
 
-	gkit "github.com/kikihakiem/gkit/core"
-	"github.com/kikihakiem/gkit/example/internal/audit"
-	httptransport "github.com/kikihakiem/gkit/transport/http"
+	gkit "github.com/ananinja/gkit/core"
+	"github.com/ananinja/gkit/example/internal/audit"
+	httptransport "github.com/ananinja/gkit/transport/http"
 )
 
 func createEventHTTPHandler(eventSvc *audit.EventService) http.Handler {

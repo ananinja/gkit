@@ -8,7 +8,7 @@ import (
 
 	"github.com/labstack/echo/v4"
 
-	gkit "github.com/kikihakiem/gkit/core"
+	gkit "github.com/ananinja/gkit/core"
 )
 
 // Handler wraps an endpoint and implements echo.HandlerFunc.

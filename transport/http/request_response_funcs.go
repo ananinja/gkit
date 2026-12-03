@@ -2,7 +2,7 @@ package http
 
 import (
 	"context"
-	gkit "github.com/kikihakiem/gkit/core"
+	gkit "github.com/ananinja/gkit/core"
 	"net/http"
 )
 

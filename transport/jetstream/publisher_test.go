@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	gkit "github.com/kikihakiem/gkit/core"
-	jstransport "github.com/kikihakiem/gkit/transport/jetstream"
+	gkit "github.com/ananinja/gkit/core"
+	jstransport "github.com/ananinja/gkit/transport/jetstream"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"
 )

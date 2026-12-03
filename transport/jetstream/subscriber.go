@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 
-	gkit "github.com/kikihakiem/gkit/core"
+	gkit "github.com/ananinja/gkit/core"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"
 )

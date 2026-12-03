@@ -4,9 +4,9 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/kikihakiem/gkit/example/internal/audit"
-	"github.com/kikihakiem/gkit/example/internal/repository"
-	"github.com/kikihakiem/gkit/example/internal/transport"
+	"github.com/ananinja/gkit/example/internal/audit"
+	"github.com/ananinja/gkit/example/internal/repository"
+	"github.com/ananinja/gkit/example/internal/transport"
 )
 
 func main() {

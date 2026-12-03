@@ -2,7 +2,7 @@ package echo
 
 import (
 	"context"
-	gkit "github.com/kikihakiem/gkit/core"
+	gkit "github.com/ananinja/gkit/core"
 
 	"github.com/labstack/echo/v4"
 )

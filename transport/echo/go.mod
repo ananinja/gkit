@@ -1,9 +1,9 @@
-module github.com/kikihakiem/gkit/transport/echo
+module github.com/ananinja/gkit/transport/echo
 
 go 1.22
 
 require (
-	github.com/kikihakiem/gkit/core v0.6.0
+	github.com/ananinja/gkit/core v0.7.0
 	github.com/labstack/echo/v4 v4.12.0
 	github.com/stretchr/testify v1.8.4
 )

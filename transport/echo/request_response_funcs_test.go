@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	echotransport "github.com/kikihakiem/gkit/transport/echo"
+	echotransport "github.com/ananinja/gkit/transport/echo"
 	"github.com/labstack/echo/v4"
 )
 

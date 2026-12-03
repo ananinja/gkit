@@ -1,3 +1,3 @@
-module github.com/kikihakiem/gkit/core
+module github.com/ananinja/gkit/core
 
 go 1.22

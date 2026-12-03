@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	gkit "github.com/kikihakiem/gkit/core"
-	echotransport "github.com/kikihakiem/gkit/transport/echo"
+	gkit "github.com/ananinja/gkit/core"
+	echotransport "github.com/ananinja/gkit/transport/echo"
 	"github.com/labstack/echo/v4"
 )
 

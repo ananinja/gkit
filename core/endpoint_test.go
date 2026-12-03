@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"testing"
 
-	gkit "github.com/kikihakiem/gkit/core"
+	gkit "github.com/ananinja/gkit/core"
 )
 
 type getOrderRequest struct{ ID string }

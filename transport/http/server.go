@@ -6,7 +6,7 @@ import (
 	"errors"
 	"net/http"
 
-	gkit "github.com/kikihakiem/gkit/core"
+	gkit "github.com/ananinja/gkit/core"
 )
 
 // Server wraps an endpoint and implements http.Handler.

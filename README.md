@@ -1,6 +1,6 @@
 # gkit
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/kikihakiem/gkit/core.svg)](https://pkg.go.dev/github.com/kikihakiem/gkit/core)
+[![Go Reference](https://pkg.go.dev/badge/github.com/ananinja/gkit/core.svg)](https://pkg.go.dev/github.com/ananinja/gkit/core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Go version](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go)](https://go.dev/dl/)
 
@@ -35,17 +35,17 @@ Each directory is a separate Go module, so a service downloads only the transpor
 
 | Module | Description | Docs | CI |
 |---|---|---|---|
-| [`core`](core) | Endpoints, endpoint middleware, and the shared function types | [![Go Reference](https://pkg.go.dev/badge/github.com/kikihakiem/gkit/core.svg)](https://pkg.go.dev/github.com/kikihakiem/gkit/core) | [![Core](https://github.com/kikihakiem/gkit/actions/workflows/core.yml/badge.svg)](https://github.com/kikihakiem/gkit/actions/workflows/core.yml) |
-| [`transport/http`](transport/http) | `net/http` server and client | [![Go Reference](https://pkg.go.dev/badge/github.com/kikihakiem/gkit/transport/http.svg)](https://pkg.go.dev/github.com/kikihakiem/gkit/transport/http) | [![HTTP](https://github.com/kikihakiem/gkit/actions/workflows/transport-http.yml/badge.svg)](https://github.com/kikihakiem/gkit/actions/workflows/transport-http.yml) |
-| [`transport/echo`](transport/echo) | [Echo](https://echo.labstack.com) handler | [![Go Reference](https://pkg.go.dev/badge/github.com/kikihakiem/gkit/transport/echo.svg)](https://pkg.go.dev/github.com/kikihakiem/gkit/transport/echo) | [![Echo](https://github.com/kikihakiem/gkit/actions/workflows/transport-echo.yml/badge.svg)](https://github.com/kikihakiem/gkit/actions/workflows/transport-echo.yml) |
-| [`transport/jetstream`](transport/jetstream) | NATS JetStream publisher and subscriber | [![Go Reference](https://pkg.go.dev/badge/github.com/kikihakiem/gkit/transport/jetstream.svg)](https://pkg.go.dev/github.com/kikihakiem/gkit/transport/jetstream) | [![Jetstream](https://github.com/kikihakiem/gkit/actions/workflows/transport-jetstream.yml/badge.svg)](https://github.com/kikihakiem/gkit/actions/workflows/transport-jetstream.yml) |
+| [`core`](core) | Endpoints, endpoint middleware, and the shared function types | [![Go Reference](https://pkg.go.dev/badge/github.com/ananinja/gkit/core.svg)](https://pkg.go.dev/github.com/ananinja/gkit/core) | [![Core](https://github.com/ananinja/gkit/actions/workflows/core.yml/badge.svg)](https://github.com/ananinja/gkit/actions/workflows/core.yml) |
+| [`transport/http`](transport/http) | `net/http` server and client | [![Go Reference](https://pkg.go.dev/badge/github.com/ananinja/gkit/transport/http.svg)](https://pkg.go.dev/github.com/ananinja/gkit/transport/http) | [![HTTP](https://github.com/ananinja/gkit/actions/workflows/transport-http.yml/badge.svg)](https://github.com/ananinja/gkit/actions/workflows/transport-http.yml) |
+| [`transport/echo`](transport/echo) | [Echo](https://echo.labstack.com) handler | [![Go Reference](https://pkg.go.dev/badge/github.com/ananinja/gkit/transport/echo.svg)](https://pkg.go.dev/github.com/ananinja/gkit/transport/echo) | [![Echo](https://github.com/ananinja/gkit/actions/workflows/transport-echo.yml/badge.svg)](https://github.com/ananinja/gkit/actions/workflows/transport-echo.yml) |
+| [`transport/jetstream`](transport/jetstream) | NATS JetStream publisher and subscriber | [![Go Reference](https://pkg.go.dev/badge/github.com/ananinja/gkit/transport/jetstream.svg)](https://pkg.go.dev/github.com/ananinja/gkit/transport/jetstream) | [![Jetstream](https://github.com/ananinja/gkit/actions/workflows/transport-jetstream.yml/badge.svg)](https://github.com/ananinja/gkit/actions/workflows/transport-jetstream.yml) |
 
 ## Installation
 
 gkit requires Go 1.22 or later.
 
 ```sh
-go get github.com/kikihakiem/gkit/core github.com/kikihakiem/gkit/transport/http
+go get github.com/ananinja/gkit/core github.com/ananinja/gkit/transport/http
 ```
 
 ## Quick start
@@ -60,8 +60,8 @@ import (
 	"log"
 	"net/http"
 
-	gkit "github.com/kikihakiem/gkit/core"
-	httptransport "github.com/kikihakiem/gkit/transport/http"
+	gkit "github.com/ananinja/gkit/core"
+	httptransport "github.com/ananinja/gkit/transport/http"
 )
 
 type GetOrderRequest struct{ ID string }
@@ -169,7 +169,7 @@ httptransport.NewServer(endpoint, decode, encode, httptransport.ServerErrorEncod
 
 ## Versioning
 
-Each module has its own version, tagged as `<module path>/vX.Y.Z`, for example `transport/http/v0.7.0`. The modules are at v0, so a minor version can contain breaking changes. The [releases](https://github.com/kikihakiem/gkit/releases) describe the changes in each version.
+Each module has its own version, tagged as `<module path>/vX.Y.Z`, for example `transport/http/v0.7.0`. The modules are at v0, so a minor version can contain breaking changes. The [releases](https://github.com/ananinja/gkit/releases) describe the changes in each version.
 
 ## License
 

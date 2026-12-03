@@ -1,9 +1,9 @@
 package transport
 
 import (
-	gkit "github.com/kikihakiem/gkit/core"
-	"github.com/kikihakiem/gkit/example/internal/audit"
-	jstransport "github.com/kikihakiem/gkit/transport/jetstream"
+	gkit "github.com/ananinja/gkit/core"
+	"github.com/ananinja/gkit/example/internal/audit"
+	jstransport "github.com/ananinja/gkit/transport/jetstream"
 	"github.com/nats-io/nats.go/jetstream"
 )
 
