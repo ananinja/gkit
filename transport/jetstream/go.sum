@@ -1,3 +1,5 @@
+github.com/ananinja/gkit/core v0.7.0 h1:HqC4knWfpMVCBpdzwauLQGjZVNtkv7kxYO9IFPyJ144=
+github.com/ananinja/gkit/core v0.7.0/go.mod h1:MXk9LSEesi54bLBcKODcHIVnufn0T1zdXUGk+7EuaME=
 github.com/klauspost/compress v1.17.5 h1:d4vBd+7CHydUqpFBgUEKkSdtSugf9YFmSkvUYPquI5E=
 github.com/klauspost/compress v1.17.5/go.mod h1:/dCuZOvVtNoHsyb+cuJD3itjs3NbnF6KH9zAO4BDxPM=
 github.com/minio/highwayhash v1.0.2 h1:Aak5U0nElisjDCfPSG79Tgzkn2gl66NxOMspRrKnA/g=
