@@ -1,3 +1,9 @@
+github.com/ananinja/gkit/core v0.7.0 h1:HqC4knWfpMVCBpdzwauLQGjZVNtkv7kxYO9IFPyJ144=
+github.com/ananinja/gkit/core v0.7.0/go.mod h1:MXk9LSEesi54bLBcKODcHIVnufn0T1zdXUGk+7EuaME=
+github.com/ananinja/gkit/transport/http v0.8.0 h1:iAhHPu1jgmNUQXels8RdzZyYj1pW4rE2VquINg2D/Lo=
+github.com/ananinja/gkit/transport/http v0.8.0/go.mod h1:EHUQY1RJh6IwMeV8mHJwyDTcLzhsdOXc5HCSv/+FEE0=
+github.com/ananinja/gkit/transport/jetstream v0.6.0 h1:n62kIKvhtJkB+5ezyiub1rgjBW5oFx37FCG11YsWzLE=
+github.com/ananinja/gkit/transport/jetstream v0.6.0/go.mod h1:ezD3A03wo6haBFztcpLfV4+W/YXMLTeONrbK/a3bIRI=
 github.com/bwmarrin/snowflake v0.3.0 h1:xm67bEhkKh6ij1790JB83OujPR5CzNe8QuQqAgISZN0=
 github.com/bwmarrin/snowflake v0.3.0/go.mod h1:NdZxfVWX+oR6y2K0o6qAYv6gIOP9rjG0/E9WsDpxqwE=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=

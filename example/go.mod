@@ -4,8 +4,8 @@ go 1.22
 
 require (
 	github.com/ananinja/gkit/core v0.7.0
-	github.com/ananinja/gkit/transport/http v0.7.0
-	github.com/ananinja/gkit/transport/jetstream v0.5.0
+	github.com/ananinja/gkit/transport/http v0.8.0
+	github.com/ananinja/gkit/transport/jetstream v0.6.0
 	github.com/nats-io/nats-server/v2 v2.10.10
 	github.com/nats-io/nats.go v1.32.0
 	github.com/nokusukun/bingo v0.3.1
